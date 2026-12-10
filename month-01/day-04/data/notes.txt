@@ -1,0 +1,5 @@
+FastAPI is a modern Python framework for building APIs.
+
+Docker packages applications and their dependencies into containers.
+
+Vector databases store numerical representations of information.

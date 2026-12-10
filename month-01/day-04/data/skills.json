@@ -1,0 +1,22 @@
+[
+    {
+        "skills":"Python",
+        "score":90,
+        "category":"Backend"
+    },
+    {
+        "skills":"React",
+        "score":95,
+        "category":"Frontend"
+    },
+    {
+        "skills":"FastAPI",
+        "score":80,
+        "category":"Backend"
+    },
+    {
+        "skills":"Docker",
+        "score":49,
+        "category":"Devops"
+    }
+]

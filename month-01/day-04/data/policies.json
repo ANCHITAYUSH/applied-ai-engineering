@@ -1,0 +1,17 @@
+[
+    {
+        "title": "Remote Work Policy",
+        "content": "Employees can work remotely with manager approval.",
+        "category": "Company Policy"
+    },
+    {
+        "title": "Leave Policy",
+        "content": "Employees receive twenty annual paid leave days.",
+        "category": "Company Policy"
+    },
+    {
+        "title": "Security Policy",
+        "content": "Employees must use multi-factor authentication.",
+        "category": "Security"
+    }
+]
